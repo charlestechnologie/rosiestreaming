@@ -1,0 +1,433 @@
+# PROMPT COMPLET — CRÉATION DU SITE WEB "ROSE STREAMING"
+
+Crée un site web complet, moderne, premium et entièrement responsive en **HTML5, CSS3 et JavaScript Vanilla (sans framework)** pour une entreprise nommée **Rose Streaming**, spécialisée dans la vente d'accès à des plateformes de streaming via des abonnements légitimes et conformes aux conditions d'utilisation des services proposés.
+
+Le site doit être professionnel, rapide, sécurisé, élégant et prêt à être hébergé immédiatement.
+
+---
+
+# IDENTITÉ VISUELLE
+
+### Nom de l'entreprise
+
+**Rose Streaming**
+
+### Slogan
+
+**"Le meilleur du streaming à portée de main."**
+
+### Palette de couleurs
+
+* Rose principal : #E91E63
+* Rose clair : #F48FB1
+* Noir : #121212
+* Gris foncé : #1E1E1E
+* Blanc : #FFFFFF
+* Vert WhatsApp : #25D366
+
+### Style graphique
+
+* Moderne
+* Premium
+* Élégant
+* Inspiré des plateformes de streaming
+* Animations fluides
+* Effets Glassmorphism
+* Dégradés subtils
+* Ombres modernes
+* Coins arrondis
+* Responsive Mobile / Tablette / Desktop
+
+---
+
+# STRUCTURE DU SITE
+
+## 1. HEADER FIXE
+
+Créer un header sticky contenant :
+
+### Logo
+
+ROSE STREAMING
+
+### Menu
+
+* Accueil
+* Offres
+* Avantages
+* Fonctionnement
+* Témoignages
+* FAQ
+* Contact
+
+### Bouton CTA
+
+**Commander Maintenant**
+
+Animation hover moderne.
+
+---
+
+# 2. HERO SECTION
+
+Créer une section spectaculaire avec :
+
+### Titre principal
+
+PROFITEZ DU STREAMING À PETIT PRIX
+
+### Sous-titre
+
+Accédez rapidement à vos contenus préférés grâce aux offres Rose Streaming.
+
+### Boutons
+
+* Voir les offres
+* Commander sur WhatsApp
+
+### Effets
+
+* Animation d'apparition
+* Fond dynamique
+* Icônes de streaming
+* Effet parallaxe léger
+
+---
+
+# 3. SECTION AVANTAGES
+
+Créer 6 cartes modernes :
+
+### Carte 1
+
+Prix compétitifs
+
+### Carte 2
+
+Activation rapide
+
+### Carte 3
+
+Support client réactif
+
+### Carte 4
+
+Paiement sécurisé
+
+### Carte 5
+
+Assistance 7j/7
+
+### Carte 6
+
+Service fiable
+
+Animations au scroll.
+
+---
+
+# 4. SECTION OFFRES
+
+Créer des cartes premium.
+
+## Offre Profil Personnel
+
+* Accès individuel
+* Qualité HD
+* Assistance incluse
+* Activation rapide
+
+Bouton :
+
+Commander
+
+## Offre Compte Personnel
+
+* Contrôle complet
+* Multi-appareils
+* Support prioritaire
+* Sécurité renforcée
+
+Bouton :
+
+Commander
+
+### IMPORTANT
+
+Les prix doivent être modifiables facilement dans JavaScript :
+
+```javascript
+const prixProfil = "1000 HTG";
+const prixCompte = "2500 HTG";
+```
+
+---
+
+# 5. COMMENT ÇA MARCHE ?
+
+Créer une timeline animée.
+
+### Étape 1
+
+Choisissez une offre
+
+### Étape 2
+
+Contactez-nous
+
+### Étape 3
+
+Effectuez le paiement
+
+### Étape 4
+
+Recevez vos accès
+
+### Étape 5
+
+Profitez de votre service
+
+---
+
+# 6. TÉMOIGNAGES CLIENTS
+
+Créer un slider automatique JavaScript.
+
+Inclure :
+
+* 5 témoignages
+* Notes 5 étoiles
+* Défilement automatique toutes les 5 secondes
+* Navigation précédente / suivante
+
+---
+
+# 7. FAQ
+
+Créer un accordéon interactif.
+
+Questions :
+
+### Comment commander ?
+
+### Comment recevoir mon accès ?
+
+### Le support est-il disponible ?
+
+### Puis-je renouveler mon abonnement ?
+
+### Quels sont les moyens de paiement disponibles ?
+
+Animation d'ouverture fluide.
+
+---
+
+# 8. SECTION CONTACT
+
+Créer un formulaire élégant.
+
+## Champs
+
+Nom complet
+
+Téléphone
+
+Email
+
+Offre choisie
+
+Message
+
+---
+
+# INTÉGRATION WHATSAPP
+
+IMPORTANT :
+
+Le formulaire ne doit PAS envoyer d'email.
+
+Lorsque l'utilisateur clique sur "Envoyer", JavaScript doit ouvrir automatiquement WhatsApp avec toutes les informations du formulaire.
+
+### Numéro WhatsApp
+
++509 4051 1782
+
+### Lien API
+
+```text
+https://wa.me/556596478653
+```
+
+### Message généré automatiquement
+
+```text
+Bonjour Rose Streaming,
+
+Je souhaite commander une offre.
+
+Nom : [Nom]
+
+Téléphone : [Téléphone]
+
+Email : [Email]
+
+Offre choisie : [Offre]
+
+Message :
+[Message]
+
+Merci.
+```
+
+### Fonction JavaScript attendue
+
+```javascript
+document.getElementById('contactForm').addEventListener('submit', function(e){
+e.preventDefault();
+
+const nom = document.getElementById('nom').value;
+const telephone = document.getElementById('telephone').value;
+const email = document.getElementById('email').value;
+const offre = document.getElementById('offre').value;
+const message = document.getElementById('message').value;
+
+const texte = `
+Bonjour Rose Streaming,
+
+Je souhaite commander une offre.
+
+Nom : ${nom}
+Téléphone : ${telephone}
+Email : ${email}
+
+Offre choisie : ${offre}
+
+Message :
+${message}
+
+Merci.
+`;
+
+window.open(
+`https://wa.me/556596478653?text=${encodeURIComponent(texte)}`,
+'_blank'
+);
+});
+```
+
+---
+
+# BOUTON WHATSAPP FLOTTANT
+
+Créer un bouton flottant :
+
+* Bas à droite
+* Icône WhatsApp SVG
+* Couleur #25D366
+* Animation pulsation
+* Visible sur toutes les pages
+
+Lien :
+
+```html
+https://wa.me/556596478653
+```
+
+---
+
+# BOUTONS COMMANDER
+
+Tous les boutons :
+
+* Commander
+* Acheter maintenant
+* Voir l'offre
+
+doivent ouvrir WhatsApp automatiquement.
+
+### Exemple
+
+```javascript
+function commander(offre){
+
+const message =
+`Bonjour Rose Streaming, je souhaite commander l'offre : ${offre}`;
+
+window.open(
+`https://wa.me/556596478653?text=${encodeURIComponent(message)}`,
+'_blank'
+);
+
+}
+```
+
+---
+
+# FOOTER
+
+Contient :
+
+* Logo Rose Streaming
+* Liens rapides
+* Réseaux sociaux
+* WhatsApp
+* Facebook
+* Instagram
+
+Texte :
+
+© 2026 Rose Streaming - Tous droits réservés
+
+---
+
+# FONCTIONNALITÉS JAVASCRIPT
+
+Ajouter :
+
+* Menu mobile responsive
+* FAQ accordéon
+* Slider témoignages
+* Défilement fluide
+* Bouton retour en haut
+* Animations au scroll
+* Validation du formulaire
+* Apparition progressive des sections
+* Effets hover avancés
+
+---
+
+# SEO
+
+Ajouter :
+
+* Meta title
+* Meta description
+* Meta keywords
+* Open Graph
+* Twitter Cards
+* Favicon SVG
+
+---
+
+# PERFORMANCE
+
+Le code doit être :
+
+* Professionnel
+* Commenté
+* Optimisé
+* Rapide
+* Accessible
+* Compatible tous navigateurs modernes
+
+---
+
+# LIVRAISON ATTENDUE
+
+Générer séparément :
+
+* `index.html`
+* `style.css`
+* `script.js`
+
+Le résultat doit être visuellement haut de gamme, moderne, attractif, totalement fonctionnel et prêt à être mis en ligne immédiatement.
